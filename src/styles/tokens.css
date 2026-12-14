@@ -1,0 +1,26 @@
+:root {
+  /* OriginArc Brand Palette */
+  --oa-bg-primary: #F8F6F1;      /* Warm Alabaster */
+  --oa-bg-secondary: #EAE4D7;    /* Soft Sand */
+  --oa-bg-surface: #FFFDF9;      /* Elevated Alabaster */
+  --oa-text-primary: #243328;    /* Deep Forest */
+  --oa-text-muted: #59635B;      /* Muted Moss Slate */
+  --oa-text-subtle: #747E76;     /* Subtle Sage Neutral */
+  --oa-accent: #C46D4E;          /* Terracotta */
+  --oa-accent-hover: #A6563A;    /* Deep Terracotta */
+  --oa-border: #DDD6C7;          /* Warm Linen Border */
+  --oa-border-strong: #C6BDA9;   /* Earthy Divider */
+
+  /* Typography */
+  --oa-font-serif: 'Cormorant Garamond', 'Playfair Display', Georgia, serif;
+  --oa-font-sans: 'Plus Jakarta Sans', Inter, system-ui, -apple-system, sans-serif;
+
+  /* Spacing & Layout */
+  --oa-header-height: 4.75rem;
+  --oa-sidebar-width: 17rem;
+  --oa-container-max: 1400px;
+
+  /* Focus Ring */
+  --oa-focus-ring: 2px solid #C46D4E;
+  --oa-focus-offset: 2px;
+}
